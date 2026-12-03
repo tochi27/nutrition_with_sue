@@ -101,7 +101,7 @@ The contact and newsletter forms share a single EmailJS template (the free plan 
    Save it and copy the **Template ID**.
 4. **Copy your Public Key** from **Account → General**.
 5. Open `js/main.js`, find the `EMAILJS` block near the forms code, and replace `YOUR_PUBLIC_KEY`, `YOUR_SERVICE_ID` and `YOUR_TEMPLATE_ID` with your values. They're designed to be public, so it's fine to keep them in the code.
-6. **Test:** run `npm run dev` and send each form once. Emails arrive with subjects like "New discovery call request from Jane Smith", listing every field the visitor filled in.
+6. **Test:** run `npm run dev` and send each form once. Emails arrive with subjects like "New clarity call request from Jane Smith", listing every field the visitor filled in.
 
 **Recommended:** look through **Account → Security** in EmailJS. If your plan lets you restrict which websites can send with your keys, add your site's domain there (and `localhost` while testing).
 
@@ -111,7 +111,7 @@ If a form shows an error, press F12 and open the **Console** tab: the reason fro
 
 The "Book a Consultation" section shows Sue's Calendly calendar.
 
-**Current setup (Calendly free plan, one active event):** only the **Free Discovery Call** (`https://calendly.com/nutritionwithsusan/30min`) is bookable. Clicking any other consultation shows a short "Start with a free discovery call" message, with a button that switches to the free call's calendar. In Calendly, the free call event must be the one that's switched **on** under **Scheduling → Event Types**.
+**Current setup (Calendly free plan, one active event):** only the **Free Clarity Call** (`https://calendly.com/nutritionwithsusan/30min`) is bookable. Clicking any other consultation shows a short "Start with a free clarity call" message, with a button that switches to the free call's calendar. In Calendly, the free call event must be the one that's switched **on** under **Scheduling → Event Types**.
 
 **If Sue upgrades Calendly:** switch her other events back on, then paste their links into the `CALENDLY` block in `js/main.js`. They're listed in a comment just above it. Each consultation then gets its own calendar again.
 

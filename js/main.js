@@ -46,9 +46,9 @@
     //   Initial Nutrition Assessment: https://calendly.com/nutritionwithsusan/new-meeting
     //   1:1 Coaching Package:         https://calendly.com/nutritionwithsusan/1-1-coaching-package
     //   Group Programme:              https://calendly.com/nutritionwithsusan/group-programme
-    var FREE_CALL = 'Free Discovery Call';
+    var FREE_CALL = 'Free Clarity Call';
     var CALENDLY = {
-      'Free Discovery Call': 'https://calendly.com/nutritionwithsusan/30min',
+      'Free Clarity Call': 'https://calendly.com/nutritionwithsusan/30min',
       'Initial Nutrition Assessment': '',
       '1:1 Coaching Package': '',
       'Group Programme': ''
@@ -66,7 +66,7 @@
     var bookingCard = document.querySelector('.booking-calendar');
     var singleColumn = window.matchMedia('(max-width: 960px)');
     var calendlyRequested = false;
-    var currentService = 'Free Discovery Call';
+    var currentService = 'Free Clarity Call';
 
     function calendlyUrl(service) {
       var url = CALENDLY[service];
@@ -80,10 +80,10 @@
         // This service isn't bookable directly: start with the free call instead
         embed.innerHTML =
           '<div class="calendly-soon">' +
-            '<p class="calendly-soon-title">Start with a free discovery call</p>' +
+            '<p class="calendly-soon-title">Start with a free clarity call</p>' +
             '<p>We’ll talk through your goals and plan your ' + currentService + ' together. ' +
             'It’s 20 minutes, with no commitment.</p>' +
-            '<button type="button" class="btn-primary" data-pick="' + FREE_CALL + '">Book a Free Discovery Call <span class="arrow">→</span></button>' +
+            '<button type="button" class="btn-primary" data-pick="' + FREE_CALL + '">Book a Free Clarity Call <span class="arrow">→</span></button>' +
             '<a href="#contact" class="btn-ghost">Or send a question first <span>→</span></a>' +
           '</div>';
       } else {
@@ -149,7 +149,7 @@
       showCalendar();
     }
 
-    // "Book a Free Discovery Call" button inside the message switches to the free call
+    // "Book a Free Clarity Call" button inside the message switches to the free call
     embed.addEventListener('click', function (e) {
       var pick = e.target.closest('[data-pick]');
       if (!pick) return;
