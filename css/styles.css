@@ -218,6 +218,35 @@ button[disabled]{opacity:.6; cursor:wait;}
 }
 .service-link:hover{gap:12px;}
 
+/* PACKAGES */
+.packages{background:var(--sand);}
+.packages-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:24px; align-items:stretch;}
+.package-card{
+  position:relative; display:flex; flex-direction:column;
+  background:var(--white); border:1px solid var(--sand); border-radius:4px; padding:44px 36px 36px;
+  transition:transform .35s var(--ease-out), box-shadow .35s var(--ease-out), border-color .2s;
+}
+.package-card:hover{transform:translateY(-6px); box-shadow:0 20px 50px rgba(44,44,42,.08); border-color:rgba(92,122,82,.3);}
+.package-card--featured{border-color:var(--accent); box-shadow:0 20px 50px -24px rgba(92,122,82,.55);}
+.package-card--featured:hover{border-color:var(--accent);}
+.package-badge{
+  position:absolute; top:-12px; left:36px;
+  font-size:.65rem; letter-spacing:.12em; text-transform:uppercase;
+  background:var(--accent); color:var(--white); padding:5px 14px; border-radius:20px;
+}
+.package-card h3{font-family:var(--serif); font-size:1.5rem; font-weight:400; margin-bottom:6px;}
+.package-sub{font-size:.88rem; color:var(--muted); line-height:1.6;}
+/* Same height in every card (only some have a note), so the dividers below line up */
+.package-price-row{min-height:92px; margin-top:26px;}
+.package-price{font-family:var(--serif); font-size:3.2rem; font-weight:300; color:var(--accent); line-height:1; margin-bottom:8px;}
+.package-note{font-size:.75rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted);}
+.package-card .check-list{margin:24px 0 32px; padding-top:24px; border-top:1px solid var(--sand); flex:1;}
+.package-cta{align-self:flex-start;}
+.package-card .btn-primary.package-cta{align-self:stretch; text-align:center;}
+.packages-foot{margin-top:40px; text-align:center; font-size:.95rem; color:var(--muted);}
+.packages-foot a{color:var(--accent); text-underline-offset:3px;}
+.packages-foot a:hover{color:var(--charcoal);}
+
 /* PORTFOLIO */
 .portfolio{background:var(--white);}
 .portfolio-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;}
@@ -711,6 +740,9 @@ button[disabled]{opacity:.6; cursor:wait;}
   .about-panel.has-photo{aspect-ratio:4/5; min-height:0; padding:28px;}
   .about-leaf{right:16px;}
   .portfolio-grid, .blog-grid, .testi-grid{grid-template-columns:1fr;}
+  .packages-grid{grid-template-columns:1fr; max-width:520px; margin:0 auto; gap:32px;}
+  .package-card{padding:40px 28px 32px;}
+  .package-price-row{min-height:0;}
   .booking-steps{grid-template-columns:1fr; margin-bottom:48px;}
   .booking-step{display:grid; grid-template-columns:40px 1fr; column-gap:16px; text-align:left; padding:18px 20px; align-items:center;}
   .booking-step .step-num{grid-row:span 2; width:40px; height:40px; margin:0; font-size:1.15rem;}

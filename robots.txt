@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nutritionwithsue.netlify.app/sitemap.xml
+Sitemap: https://nutritionwithsue.com/sitemap.xml

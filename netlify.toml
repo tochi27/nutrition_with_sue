@@ -6,7 +6,7 @@
 [build.environment]
   NODE_VERSION = "22"
 
-# Shortcut for Sue: nutritionwithsue.netlify.app/admin opens her blog editor
+# Shortcut for Sue: nutritionwithsue.com/admin opens her blog editor
 [[redirects]]
   from = "/admin"
   to = "https://app.pagescms.org"

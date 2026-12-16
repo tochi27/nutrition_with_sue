@@ -149,11 +149,13 @@
       showCalendar();
     }
 
-    // "Book a Free Clarity Call" button inside the message switches to the free call
-    embed.addEventListener('click', function (e) {
+    // Anything marked data-pick selects that consultation: the "Book a Free Clarity Call"
+    // button inside the message, and the package cards' links (which also scroll to #booking)
+    document.addEventListener('click', function (e) {
       var pick = e.target.closest('[data-pick]');
       if (!pick) return;
-      selectService(document.querySelector('.booking-option[data-name="' + pick.getAttribute('data-pick') + '"]'));
+      var option = document.querySelector('.booking-option[data-name="' + pick.getAttribute('data-pick') + '"]');
+      if (option && option.getAttribute('data-name') !== currentService) selectService(option);
     });
 
     options.forEach(function (option) {

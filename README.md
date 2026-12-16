@@ -2,7 +2,7 @@
 
 Website for Susan Emuze, Registered Associate Nutritionist (ANutr, AfN).
 
-Live at **https://nutritionwithsue.netlify.app**, hosted on Netlify, which rebuilds and redeploys automatically on every push to `main`. The site is built with [Eleventy](https://www.11ty.dev), a simple static site generator: the pages are plain HTML and CSS, and Eleventy adds the shared header/footer and turns blog posts into pages. Bookings are made through an embedded [Calendly](https://calendly.com) calendar, the contact and newsletter forms are sent through [EmailJS](https://www.emailjs.com), and Sue writes blog posts in [Pages CMS](https://pagescms.org).
+Live at **https://nutritionwithsue.com** (DNS managed by Netlify; the old nutritionwithsue.netlify.app address redirects there), hosted on Netlify, which rebuilds and redeploys automatically on every push to `main`. The site is built with [Eleventy](https://www.11ty.dev), a simple static site generator: the pages are plain HTML and CSS, and Eleventy adds the shared header/footer and turns blog posts into pages. Bookings are made through an embedded [Calendly](https://calendly.com) calendar, the contact and newsletter forms are sent through [EmailJS](https://www.emailjs.com), and Sue writes blog posts in [Pages CMS](https://pagescms.org).
 
 ## Structure
 
@@ -64,7 +64,7 @@ The homepage shows the three newest posts automatically, and the blog page lists
 
 ## Set up Sue's blog editor (Pages CMS)
 
-Sue writes and edits posts at **https://app.pagescms.org** (or the shortcut **nutritionwithsue.netlify.app/admin**). Saving a post commits it to GitHub, and Netlify rebuilds the site; the post is live within a minute or two.
+Sue writes and edits posts at **https://app.pagescms.org** (or the shortcut **nutritionwithsue.com/admin**). Saving a post commits it to GitHub, and Netlify rebuilds the site; the post is live within a minute or two.
 
 One-time setup (done by the repo owner, tochi27):
 
@@ -129,7 +129,7 @@ Netlify is connected to the GitHub repo and builds the site on every push to `ma
 - [ ] **Portfolio stats:** confirm "70%+", "120+", and the other figures are accurate and can be evidenced.
 - [ ] **Privacy policy:** review `privacy.html`, confirm the retention periods, and pay the ICO data protection fee if required.
 
-- [ ] **Custom domain (optional):** the site is live at https://nutritionwithsue.netlify.app. If Sue gets her own domain, connect it in Netlify (**Domain management**), then replace `nutritionwithsue.netlify.app` everywhere it appears: the `<head>` of `index.html` and `privacy.html`, `robots.txt`, and `sitemap.xml`.
+- [ ] **Google Search Console:** add `nutritionwithsue.com` as a new property, verify it, and submit `https://nutritionwithsue.com/sitemap.xml`. (The verification file in the repo only covers the old netlify.app address.)
 
 ## Later
 
