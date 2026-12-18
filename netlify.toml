@@ -6,6 +6,15 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# Retire the old address: anything on nutritionwithsue.netlify.app goes to the same page
+# on nutritionwithsue.com (301 = permanent, so Google moves everything to the new domain).
+# Deploy previews use other netlify.app addresses, so they still work.
+[[redirects]]
+  from = "https://nutritionwithsue.netlify.app/*"
+  to = "https://nutritionwithsue.com/:splat"
+  status = 301
+  force = true
+
 # Shortcut for Sue: nutritionwithsue.com/admin opens her blog editor
 [[redirects]]
   from = "/admin"
